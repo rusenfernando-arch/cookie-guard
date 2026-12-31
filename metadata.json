@@ -1,0 +1,6 @@
+{
+  "name": "Cookie Guard",
+  "description": "Manifest V3 Chrome/Edge browser extension and interactive workbench for auditing cookie flags, detecting heuristic URL exfiltration patterns, managing declarativeNetRequest domain blocks, and performing tab-aware cookie cleanup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
